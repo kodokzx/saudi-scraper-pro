@@ -1,0 +1,1586 @@
+[
+    {
+        "Nama Program": "برنامج واعد للتسريع الأكاديمي الطب ( Academic Acceleration Medicine )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الصناعية (الإدارة الهندسية والنظم) بالرسالة ( INDUSTRIAL ENGINEERING(Engineering Management&Systems))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الصناعية (الإدارة الهندسية والنظم) بالرسالة ( INDUSTRIAL ENGINEERING(Engineering Management&Systems))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (ميكانيكا تطبيقية) بالرسالة ( MECHANICAL ENGINEERING (Applied Mechanics))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (ميكانيكا تطبيقية) بالرسالة ( MECHANICAL ENGINEERING(Applied Mechanics))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "جيولوجيا البنائية والاستشعار عن بعد بالرسالة ( STR.GEOLOGY & REMOTE SENSING)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "جيولوجيا البنائية والاستشعار عن بعد بالرسالة ( STR.GEOLOGY & REMOTE SENSING)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "برنامج واعد للتسريع الأكاديمي الحاسبات وتقنية المعلومات ( Academic Acceleration Computing and Information Technology)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "برنامج واعد للتسريع الأكاديمي الهندسة ( Academic Acceleration Engineering)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "المحاسبة بالرسالة ( ACCOUNTING)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "المحاسبة بالرسالة ( ACCOUNTING)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العمارة و التخطيط ( المواهب الخاصة) ( Architecture and Planning (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (البساتين) بالرسالة ( ARID LAND AGRICULTURE(HORTICULTURE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "اللغة الإنجليزية (تعليم اللغة الانجليزية للناطقين بغيرها) بالرسالة ( ARTS IN ENGLISH LANGUAGE(TESOL))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الأعمال ( BUS. ADMINISTRATION IN BUSINESS ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "إدارة الأعمال ( BUS. ADMINISTRATION IN BUSINESS ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "إدارة الأعمال بالرسالة ( BUSINESS ADMINISTRATION)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "إدارة الأعمال بالرسالة ( BUSINESS ADMINISTRATION)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة التشييد) بالرسالة ( CIVIL ENGINEERING(CONSTRUCTION ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الملابس والنسيج (تصميم الازياء) بالرسالة ( CLOTHING & TEXTILES(FASHION DESIGN))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الملابس والنسيج (تصميم الازياء) بالرسالة ( CLOTHING & TEXTILES(FASHION DESIGN))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام بالرسالة ( COMMUNICATIONS AND MEDIA)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام بالرسالة ( COMMUNICATIONS AND MEDIA)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "علوم الحاسبات بالرسالة ( COMPUTER SCIENCE)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاقتصاد بالرسالة ( ECONOMICS)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاقتصاد بالرسالة ( ECONOMICS)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "دراسات الطفولة(القيادة التربوية في الطفولة م.) بالرسالة ( EDUCATION IN CHILDHOOD STUDIES(EDUCATIO.LEADERSH.IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "دراسات الطفولة (الموهبة والنبوغ في الطفولة م.) بالرسالة ( EDUCATION IN CHILDHOOD STUDIES(GIFTEDNESS&TALENT IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "النبوغ ( EDUCATION IN CHILDHOOD STUDIES(GIFTEDNESS&TALENT IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الماجستير في التربية في تخصص الإدارة التربوية ( EDUCATION IN EDUCATIONAL ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الإدارة التربوية ( EDUCATION IN EDUCATIONAL ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الإدارة التربوية مشروع بحثي ( EDUCATIONAL ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "اللغة الإنجليزية (تعليم اللغة الانجليزية للناطقين بغيرها) بالرسالة ( ENGLISH LANGUAGE(TESOL))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العلوم الأسرية بالرسالة ( FAMILY SCIENCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الإدارة الصحية بالرسالة ( Health administration)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الإدارة الصحية بالرسالة ( Health administration)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "إدارة خدمات صحية ومستشفيات بالرسالة ( HEALTH SERVICES MANAGE.&HOSPT)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "علوم الأنسان والتصميم ( المواهب الخاصة) ( Human Sciences and Design (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "جيولوجيا المياه بالرسالة ( HYDROGEOLOGY)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "جيولوجيا المياه بالرسالة ( HYDROGEOLOGY)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "المساحة البحرية بالرسالة ( HYDROGRAPHIC SURVEYING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "علوم وإدارة موارد المياه بالرسالة ( HYDROLOGY&WATER RESOUR. MANAG.)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم وإدارة موارد المياه بالرسالة ( HYDROLOGY&WATER RESOUR. MANAG.)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تقنية المعلومات بالرسالة ( INFORMATION TECHNOLOGY)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تقنية المعلومات بالرسالة ( INFORMATION TECHNOLOGY)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "التمويل الإسلامي بالرسالة ( ISLAMIC FINANCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (تصميم ميكانيكي) بالرسالة ( MECHANICAL ENGINEERING(Applied Mechanics))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "هندسة التعدين بالرسالة ( MINING ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "هندسة التعدين بالرسالة ( MINING ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "القانون العام بالرسالة ( PUBLIC LAW)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (وقاية المحاصيل) بالرسالة ( SCIENCE IN ARID LAND AGRICULTURE(CROP PROTECTION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (البساتين) بالرسالة ( SCIENCE IN ARID LAND AGRICULTURE(HORTICULTURE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة البيئة) بالرسالة ( SCIENCE IN CIVIL ENGINEERING(ENVIRONMENTAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "المحاسبة بالرسالة (ACCOUNTING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "المحاسبة بالرسالة (ACCOUNTING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم الطبية التطبيقية (Applied Medical Sciences)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم الطبية التطبيقية (المواهب الخاصة) (Applied Medical Sciences (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تعليم اللغة العربية للناطقين بغيرها (Arabic Language for Non Native Speakers)",
+        "Gelar": "دبلوم",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العمارة والتخطيط (Architecture and Planning)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العمارة والتخطيط (Architecture and Planning)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (وقاية المحاصيل) بالرسالة (ARID LAND AGRICULTURE(CROP PROTECTION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (المحاصيل الحقلية وعلوم التربة) بالرسالة (ARID LAND AGRICULTURE(FIELD CROPS&SOIL SCIENCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة(المحاصيل الحقلية وعلوم التربة) بالرسالة (ARID LAND AGRICULTURE(FIELD CROPS&SOIL SCIENCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (الموارد الطبيعية المتجددة) بالرسالة (ARID LAND AGRICULTURE(RENEWABLE NATURAL RESOURCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "زراعة المناطق الجافة (الموارد الطبيعية المتجددة) بالرسالة (ARID LAND AGRICULTURE(RENEWABLE NATURAL RESOURCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الآداب (ARTS )",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الآداب والعلوم الإنسانية (Arts and Humanities)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الآداب والعلوم الإنسانية (Arts and Humanities)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الآداب والعلوم الإنسانية ( المواهب الخاصة) (Arts and Humanities(Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "إدارة الأعمال مشروع بحثي (BUSINESS ADMINISTRATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الكيميائية بالرسالة (CHEMICAL ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الكيميائية بالرسالة (CHEMICAL ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "دراسات الطفولة (القيادة التربوية في الطفولة م.) بالرسالة (CHILDHOOD STUDIES(EDUCATIO.LEADERSH.IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "دراسات الطفولة(صعوبات التعلم في الطفولة م.) بالرسالة (CHILDHOOD STUDIES(LEARN.DISABILITIE.IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "دراسات الطفولة (صعوبات التعلم في الطفولة م.) بالرسالة (CHILDHOOD STUDIES(LEARN.DISABILITIE.IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "دراسات الطفولة (التعليم والتعلم في الطفولة م.) بالرسالة (CHILDHOOD STUDIES(TEACHING&LEARNING IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "دراسات الطفولة (التعليم والتعلم في الطفولة م.) بالرسالة (CHILDHOOD STUDIES(TEACHING&LEARNING IN EARLY CH.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة التشييد) بالرسالة (CIVIL ENGINEERING(CONSTRUCTION ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة البيئة) بالرسالة (CIVIL ENGINEERING(ENVIRONMENTAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة الإنشاءات) بالرسالة (CIVIL ENGINEERING(STRUCTURAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة الإنشاءات) بالرسالة (CIVIL ENGINEERING(STRUCTURAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة النقل) بالرسالة (CIVIL ENGINEERING(TRANSPORTATION ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة النقل) بالرسالة (CIVIL ENGINEERING(TRANSPORTATION ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة موارد المياه) بالرسالة (CIVIL ENGINEERING(WATER RESOURCES ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة المدنية (هندسة موارد المياه) بالرسالة (CIVIL ENGINEERING(WATER RESOURCES ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الملابس والنسيج (تصنيع الملابس) بالرسالة (CLOTHING & TEXTILES (APPAREL MANUFACTURING))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الملابس والنسيج (تصنيع الملابس) بالرسالة (CLOTHING & TEXTILES(APPAREL MANUFACTURING))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام (Communication and Media)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام (Communication and Media)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام (المواهب الخاصة) (Communication and Media (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام بالرسالة (COMMUNICATIONS AND MEDIA)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الاتصال والإعلام بالرسالة (COMMUNICATIONS AND MEDIA)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "نظم المعلومات الحاسوبية بالرسالة (COMPUTER INFORMATION SYSTEMS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "نظم المعلومات الحاسوبية بالرسالة (COMPUTER INFORMATION SYSTEMS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "نظم المعلومات الحاسوبية بالرسالة (COMPUTER INFORMATION SYSTEMS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الحاسبات بالرسالة (COMPUTER SCIENCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الحاسبات بالرسالة (COMPUTER SCIENCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الحاسبات بالرسالة (COMPUTER SCIENCE)",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الحاسبات بالرسالة (COMPUTER SCIENCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الحاسبات وتقنية المعلومات (Computing and Information Technology)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الحاسبات وتقنية المعلومات (Computing and Information Technology)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الحاسبات وتقنية المعلومات ( المواهب الخاصة) (Computing and Information Technology (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "طب الأسنان (Dentistry )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "طب الأسنان ( المواهب الخاصة) (Dentistry (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاقتصاد والإدارة (Economics and Administration)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الاقتصاد والإدارة (Economics and Administration)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الاقتصاد والإدارة ( المواهب الخاصة) (Economics and Administration (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التوجيه والارشاد التربوي.(مشروع بحثي) (ED. GUIDANCE AND COUNSELING(Research Project)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "القيادة التعليمية بالرسالة (EDUCATIONAL LEADERSHIP)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "القيادة التعليمية بالرسالة (EDUCATIONAL LEADERSHIP)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تقنيات التعليم بالرسالة (EDUCATIONAL TECHNOLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "تقنيات التعليم بالرسالة (EDUCATIONAL TECHNOLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "تقنيات التعليم بالرسالة (EDUCATIONAL TECHNOLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تقنيات التعليم (مشروع بحثي). (EDUCATIONAL TECHNOLOGY(Research Project))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات(هندسة حيوية طبية) بالرسالة (ELECTRICAL & COMPUTER ENG.(BIOMEDICAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات(هندسة حيوية طبية) بالرسالة (ELECTRICAL & COMPUTER ENG.(BIOMEDICAL ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات(هندسة الحاسبات) بالرسالة (ELECTRICAL & COMPUTER ENG.(COMPUTER ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات(هندسة الحاسبات) بالرسالة (ELECTRICAL & COMPUTER ENG.(COMPUTER ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات (هندسة الإلكترونيات والاتصالات) بالرسالة (ELECTRICAL & COMPUTER ENG.(ELECTRONICS&COMMUNICATION ENG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية و هندسة الحاسبات (هندسة الإلكترونيات والاتصالات) بالرسالة (ELECTRICAL & COMPUTER ENG.(ELECTRONICS&COMMUNICATION ENG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية وهندسة الحاسبات (هندسة القوى والآلات الكهربائية) بالرسالة (ELECTRICAL & COMPUTER ENG.(POWER&ELECTRICAL MACHINES ENG.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الكهربائية وهندسة الحاسبات(هندسة القوى والآلات الكهربائية) بالرسالة (ELECTRICAL & COMPUTER ENG.(POWER&ELECTRICAL MACHINES ENG.))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة (Engineering)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة (Engineering )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة ( المواهب الخاصة) (Engineering (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الجيولوجيا الهندسية والبيئية.(مشروع بحثي) (ENGINEERING GEOLOGY&ENVIRONME.( Research Project))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية(هندسة القوى الميكانيكية) بالرسالة (ENGINEERING(MECHANICAL POWER ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم البيئية (Environmental Sciences)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم البيئية (Environmental Sciences)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العلوم البيئية بالرسالة (ENVIRONMENTAL SCIENCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العلوم البيئية بالرسالة (ENVIRONMENTAL SCIENCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم البيئية ( المواهب الخاصة) (Environmental Sciences (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم الأسرية بالرسالة (FAMILY SCIENCES)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الأزياء والنسيج (تصنيع الملابس) بالرسالة (FASHION AND TEXTILE(APPAREL MANUFACTURING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الأزياء والنسيج (تصنيع الملابس) بالرسالة (FASHION AND TEXTILE(APPAREL MANUFACTURING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الأزياء والنسيج (تصميم الازياء) بالرسالة (FASHION AND TEXTILE(FASHION DESIGN))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الأزياء والنسيج (تصميم الازياء) بالرسالة (FASHION AND TEXTILE(FASHION DESIGN))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الغذاء والتغذية (علوم التغذية) بالرسالة (FOOD&NUTRITION(NUTRITIONAL SCIENCES))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الغذاء والتغذية (علوم التغذية) بالرسالة (FOOD&NUTRITION(NUTRITIONAL SCIENCES))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الجيوفيزياء مشروع بحثي (GEOPHYSICS (Research Project))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الجيوفيزياء (مشروع بحثي) (GEOPHYSICS(Research Project))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "إدارة خدمات صحية ومستشفيات بالرسالة (HEALTH SERVICES MANAGE.&HOSPT)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الانسان والتصاميم (Human Sciences and Design)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم الانسان والتصاميم (Human Sciences and Design)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "طالبات",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "المساحة البحرية بالرسالة (HYDROGRAPHIC SURVEYING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "المساحة البحرية بالرسالة (HYDROGRAPHIC SURVEYING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "طلاب",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم وإدارة موارد المياه بالرسالة (HYDROLOGY&WATER RESOUR. MANAG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "علوم وإدارة موارد المياه بالرسالة (HYDROLOGY&WATER RESOUR. MANAG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "تقنية المعلومات بالرسالة (INFORMATION TECHNOLOGY(ADVANCED INFOR. TECHNOLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "التمويل الإسلامي بالرسالة (ISLAMIC FINANCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التمويل الإسلامي بالرسالة (ISLAMIC FINANCE)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "عمارة البيئة مشروع بحثي (LANDSCAPE ARCHITECTURE(Research Project))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الحقوق (Law )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الحقوق (Law )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الحقوق ( المواهب الخاصة) (Law (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "القانون الخاص بالرسالة (LAW IN PRIVATE LAW)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (تصنيع و مواد) بالرسالة (MECHANICAL ENGINEERING(Manufacturing and Materials))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (تصنيع و مواد) بالرسالة (MECHANICAL ENGINEERING(Manufacturing and Materials))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (تصميم ميكانيكي) بالرسالة (MECHANICAL ENGINEERING(Mechanical Design))",
+        "Gelar": "دكتوراه",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (هندسة القوى الميكانيكية) بالرسالة (MECHANICAL ENGINEERING(MECHANICAL POWER ENGINEERING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (هندسة إنتاج وتصميم نظم ميكانيكية) بالرسالة (MECHANICAL ENGINEERING(PRODUCTION&MECH.S.DESIGN ENG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الهندسة الميكانيكية (هندسة إنتاج وتصميم نظم ميكانيكية) بالرسالة (MECHANICAL ENGINEERING(PRODUCTION&MECH.S.DESIGN ENG.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "علوم التأهيل الطبي (Medical Rehabilitation Sciences)",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "علوم التأهيل الطبي ( المواهب الخاصة) (Medical Rehabilitation Sciences (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الطب (Medicine )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الطب ( المواهب الخاصة) (Medicine (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الأرصاد بالرسالة (METEOROLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الأرصاد بالرسالة (METEOROLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة النووية (هندسة المفاعلات) بالرسالة (NUCLEAR ENGINEERING(REACTORS ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الهندسة النووية(هندسة المفاعلات) بالرسالة (NUCLEAR ENGINEERING(REACTORS ENGINEERING))",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التمريض (Nursing )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التمريض ( المواهب الخاصة) (Nursing (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الصيدلة (Pharmacy )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الصيدلة (المواهب الخاصة) (Pharmacy (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الفيزياء(ف.أشباه الموصلات والإلكترونيات) بالرسالة (PHYSICS (PHYSICS OF SEMICONDUCTORS&ELE.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الفيزياء (فيزياء الليزر) بالرسالة (PHYSICS(LASER PHYSICS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الفيزياء (فيزياء الليزر) بالرسالة (PHYSICS(LASER PHYSICS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الفيزياء (الفيزياء النووية) بالرسالة (PHYSICS(NUCLEAR PHYSICS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "الفيزياء(الفيزياء النووية) بالرسالة (PHYSICS(NUCLEAR PHYSICS)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "الفيزياء( ف.أشباه الموصلات والإلكترونيات) بالرسالة (PHYSICS(PHYSICS OF SEMICONDUCTORS&ELE.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "القانون الخاص بالرسالة (PRIVATE LAW)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "القانون العام بالرسالة (PUBLIC LAW)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "القانون العام بالرسالة (PUBLIC LAW)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العلوم (Science )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "العلوم (Science )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "العلوم ( المواهب الخاصة) (Science (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التربية الخاصة بالرسالة (SPECIAL EDUCATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "التربية الخاصة بالرسالة (SPECIAL EDUCATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التربية الخاصة بالرسالة (SPECIAL EDUCATION)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "تعليم اللغة العربية للناطقين بها مشروع بحثي (Teaching A. to Non-native S.)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "تقنية المعلومات بالرسالة (TECHNOLOGY(ADVANCED INFOR. TECHNOLOGY)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "السياحة (Tourism )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "السياحة (Tourism )",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "السياحة ( المواهب الخاصة) (Tourism (Special Talents))",
+        "Gelar": "بكالوريوس",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التخطيط الحضري والإقليمي (تخطيط التنمية المجتمعية) بالرسالة (URBAN&REGIONAL PLANNING(COMMUNITY DEVELOPMENT PLANNING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "التخطيط الحضري والإقليمي(تخطيط التنمية المجتمعية) بالرسالة (URBAN&REGIONAL PLANNING(COMMUNITY DEVELOPMENT PLANNING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    },
+    {
+        "Nama Program": "التخطيط الحضري والإقليمي ( تخطيط إستعمالات الأراضي) بالرسالة (URBAN&REGIONAL PLANNING(LAND USE PLANNING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "دولي"
+    },
+    {
+        "Nama Program": "التخطيط الحضري والإقليمي( تخطيط إستعمالات الأراضي) بالرسالة (URBAN&REGIONAL PLANNING(LAND USE PLANNING)",
+        "Gelar": "ماجستير",
+        "Kota": "جدة",
+        "Gender": "كلاهما",
+        "Bahasa": "العربية | الإنجليزية",
+        "Tipe Mahasiswa": "مقيم"
+    }
+]
